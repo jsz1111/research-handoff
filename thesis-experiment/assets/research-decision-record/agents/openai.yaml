@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研讨论与决策记录"
+  short_description: "记录组长认可、暂定、修订和取消的具体做法，并保留原话与接续位置"
+  default_prompt: "使用 $research-decision-record 核对本次科研讨论并记录已形成的决定。"

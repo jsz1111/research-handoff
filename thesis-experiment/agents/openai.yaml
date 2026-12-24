@@ -1,0 +1,4 @@
+interface:
+  display_name: "大论文科研团队"
+  short_description: "建立或接手科研项目，定制项目技能，协作推进论文实验"
+  default_prompt: "使用 $thesis-experiment 判断是首次建项、接手已有项目还是日常接续，按项目约定核实证据并推进当前任务。"
