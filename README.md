@@ -16,6 +16,8 @@ A Codex skill for research continuity. Audit a repository, preserve the scope of
 
 [技能入口](thesis-experiment/SKILL.md)根据任务选择[首次建项与接手](thesis-experiment/references/项目建项与接手.md)、[体检清单](thesis-experiment/references/科研项目体检.md)或[实验与协作](thesis-experiment/references/实验与协作.md)。日常讨论只读必要的材料。
 
+[科研目录与文档分工](thesis-experiment/references/科研目录与文档.md)提供可定制的项目目录示例、各文件职责和决定记录要求。
+
 ## 独立运行工具
 
 从本仓库根目录执行，需要 Python 3.9 及以上，无第三方依赖。把路径换成实际研究项目。
