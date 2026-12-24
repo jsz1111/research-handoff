@@ -50,7 +50,7 @@ class Tools(unittest.TestCase):
 
     def test_reminder(self):
         for event in ["SessionStart", "UserPromptSubmit", "PreCompact", "Stop"]:
-            r = subprocess.run([sys.executable, "-X", "utf8", SKILL / "assets/hooks/remind.py"],
+            r = subprocess.run([sys.executable, "-X", "utf8", SKILL / "assets/hooks/decision.py"],
                                input=json.dumps({"hook_event_name": event, "prompt": "private text"}),
                                capture_output=True, encoding="utf8", check=True)
             self.assertEqual(bool(json.loads(r.stdout)), event != "Stop")

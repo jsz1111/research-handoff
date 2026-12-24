@@ -1,0 +1,23 @@
+[[hooks.SessionStart]]
+[[hooks.SessionStart.hooks]]
+type = "command"
+command = "python -I -X utf8 -c \"import pathlib,runpy; p=pathlib.Path.cwd(); f=next((d/'.codex/hooks/decision.py' for d in (p,*p.parents) if (d/'.git').exists()),None); f and f.is_file() and runpy.run_path(str(f),run_name='__main__')\""
+timeout = 6
+
+[[hooks.UserPromptSubmit]]
+[[hooks.UserPromptSubmit.hooks]]
+type = "command"
+command = "python -I -X utf8 -c \"import pathlib,runpy; p=pathlib.Path.cwd(); f=next((d/'.codex/hooks/decision.py' for d in (p,*p.parents) if (d/'.git').exists()),None); f and f.is_file() and runpy.run_path(str(f),run_name='__main__')\""
+timeout = 6
+
+[[hooks.PreCompact]]
+[[hooks.PreCompact.hooks]]
+type = "command"
+command = "python -I -X utf8 -c \"import pathlib,runpy; p=pathlib.Path.cwd(); f=next((d/'.codex/hooks/decision.py' for d in (p,*p.parents) if (d/'.git').exists()),None); f and f.is_file() and runpy.run_path(str(f),run_name='__main__')\""
+timeout = 6
+
+[[hooks.Stop]]
+[[hooks.Stop.hooks]]
+type = "command"
+command = "python -I -X utf8 -c \"import pathlib,runpy; p=pathlib.Path.cwd(); f=next((d/'.codex/hooks/decision.py' for d in (p,*p.parents) if (d/'.git').exists()),None); f and f.is_file() and runpy.run_path(str(f),run_name='__main__')\""
+timeout = 6

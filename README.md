@@ -41,7 +41,7 @@ python -X utf8 thesis-experiment/scripts/init_project_skill.py "/path/to/project
 ## 记录与安全
 
 - [记录模板](thesis-experiment/assets/记录模板.md)覆盖项目看板、决定、实验计划、运行台账与结果表。按需摘取，保留自己的目录结构。
-- [可选 Hooks 示例](thesis-experiment/assets/hooks/remind.py)只输出提醒，不自动安装。审阅脚本并按宿主版本配置。安装 Skill 不会自动启用 Hooks。
+- [项目 Hooks 脚本与配置](thesis-experiment/references/Hooks与版本维护.md)提供会话提醒和回执检查。根据项目路径和宿主版本定制，安装 Skill 后需单独配置并核实是否加载。
 - 脚本在本地执行。将研究材料交给模型前请检查授权、个人信息和保密要求。不要把令牌、原始私有数据或会话导出放入公开仓库。
 
 运行 `python -X utf8 -m unittest discover -s tests -v` 可在临时目录验证工具。许可见 [MIT](LICENSE)。
